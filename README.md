@@ -6,3 +6,7 @@ Independent educational review tool.
 For study purposes only.
 
 © 2025 Soliman Anas
+
+## Screenshot
+
+![DCAS CPG chapter browser with search and study actions for summaries, flashcards, quizzes, and scenarios](docs/screenshots/chapter-browser.jpg)
